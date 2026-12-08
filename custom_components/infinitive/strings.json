@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Infinitive",
+        "description": "Enter the host and port of your Infinitive HTTP API, and the thermostat zone.",
+        "data": {
+          "host": "Host",
+          "port": "HTTP port",
+          "zone": "Zone"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the Infinitive API.",
+      "invalid_response": "Infinitive returned data that does not look like a zone configuration."
+    },
+    "abort": {
+      "already_configured": "This Infinitive zone is already configured."
+    }
+  }
+}
